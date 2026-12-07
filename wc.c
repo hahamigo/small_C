@@ -23,16 +23,4 @@ int main() {
 	}
 	printf("%d\n", nw);
 	fclose(file);
-//	state = OUT;
-//	nw = 0;
-//	c = 0;i
-//	while ((c = getchar()) != EOF) {
-//		if (c == ' ' || c == '\n' || c == '\t') {
-//			state = OUT;
-//			++nw;
-//		} else if (state == OUT) {
-//			state = IN;
-//		}
-//	}
-//	printf("%d\n", nw);
 }
